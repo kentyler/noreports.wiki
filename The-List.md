@@ -1,0 +1,1 @@
+The list should contain a collection of records that is the result of applying the collection of filters to the context.
